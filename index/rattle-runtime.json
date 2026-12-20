@@ -1,0 +1,17 @@
+{
+  "name": "rattle-runtime",
+  "versions": [
+    {
+      "archive": "packages/rattle-runtime-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:098e3ec2d49bd46358ee4cc52928d67e591b1b034e0739e83f04efa7b8b59b74",
+      "dependencies": {},
+      "description": "Bounded parallel task execution for Rattle on std threads: ordered results, a limit on concurrent tasks",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-runtime",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

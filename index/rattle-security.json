@@ -1,0 +1,20 @@
+{
+  "name": "rattle-security",
+  "versions": [
+    {
+      "archive": "packages/rattle-security-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:4212ef08566fa556300f6b82a035aae38b6c608abaa133a2ac32f3a024892794",
+      "dependencies": {
+        "rattle-base64": "^0.1",
+        "rattle-crypto": "^0.1"
+      },
+      "description": "Password hashing (PBKDF2-HMAC-SHA-256) and signed expiring tokens (HMAC-SHA-256) for Rattle; the caller supplies randomness and time; not audited",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-security",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

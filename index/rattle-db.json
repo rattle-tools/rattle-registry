@@ -1,0 +1,17 @@
+{
+  "name": "rattle-db",
+  "versions": [
+    {
+      "archive": "packages/rattle-db-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:501f96be51592cd62fe44abbcb53507d49be9d677478e8e7211f5e6eb913f95b",
+      "dependencies": {},
+      "description": "Database building blocks for Rattle: an injection-proof parameterized query builder and a PostgreSQL wire-protocol (v3) message codec; no driver yet",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-db",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

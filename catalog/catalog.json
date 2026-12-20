@@ -40,6 +40,27 @@
       ]
     },
     {
+      "description": "Application foundation for Rattle: explicit components with a dependency-ordered lifecycle, layered typed configuration, and one error type; no reflection",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-core",
+      "repository": "https://github.com/rattle-tools/rattle-core",
+      "versions": [
+        {
+          "archive": "packages/rattle-core-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:5f2a152b465e15fb51b186e1e5f7cfd32a411364766a77e3aa5d47877b91c1c3",
+          "dependencies": {
+            "rattle-toml": "^0.1"
+          },
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
       "description": "SHA-256, HMAC-SHA-256 and constant-structure comparison for Rattle, tested against published vectors (not audited)",
       "latest": "0.1.0",
       "license": "Apache-2.0",
@@ -49,6 +70,25 @@
         {
           "archive": "packages/rattle-crypto-0.1.0.rpkg.tar.gz",
           "checksum": "sha256:6c545b238e28867be00046e4f6c3e21d7007247efcf8d7a9a77a22ac68c00cea",
+          "dependencies": {},
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
+      "description": "Database building blocks for Rattle: an injection-proof parameterized query builder and a PostgreSQL wire-protocol (v3) message codec; no driver yet",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-db",
+      "repository": "https://github.com/rattle-tools/rattle-db",
+      "versions": [
+        {
+          "archive": "packages/rattle-db-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:501f96be51592cd62fe44abbcb53507d49be9d677478e8e7211f5e6eb913f95b",
           "dependencies": {},
           "proof_scope": "memory-safety",
           "proofs": "verified",
@@ -116,6 +156,47 @@
       ]
     },
     {
+      "description": "Bounded parallel task execution for Rattle on std threads: ordered results, a limit on concurrent tasks",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-runtime",
+      "repository": "https://github.com/rattle-tools/rattle-runtime",
+      "versions": [
+        {
+          "archive": "packages/rattle-runtime-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:098e3ec2d49bd46358ee4cc52928d67e591b1b034e0739e83f04efa7b8b59b74",
+          "dependencies": {},
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
+      "description": "Password hashing (PBKDF2-HMAC-SHA-256) and signed expiring tokens (HMAC-SHA-256) for Rattle; the caller supplies randomness and time; not audited",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-security",
+      "repository": "https://github.com/rattle-tools/rattle-security",
+      "versions": [
+        {
+          "archive": "packages/rattle-security-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:4212ef08566fa556300f6b82a035aae38b6c608abaa133a2ac32f3a024892794",
+          "dependencies": {
+            "rattle-base64": "^0.1",
+            "rattle-crypto": "^0.1"
+          },
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
       "description": "A TOML 1.0 configuration parser for Rattle (without date-times); strict, bounded nesting",
       "latest": "0.1.0",
       "license": "Apache-2.0",
@@ -145,6 +226,27 @@
           "archive": "packages/rattle-uuid-0.1.0.rpkg.tar.gz",
           "checksum": "sha256:5129030de252d9e383bec9ea0939c0824a7075e7b2bbb5b3815af034e90bc56e",
           "dependencies": {},
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
+      "description": "HTTP routing, middleware and deny-by-default authorization policies for Rattle, built on rattle-http",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-web",
+      "repository": "https://github.com/rattle-tools/rattle-web",
+      "versions": [
+        {
+          "archive": "packages/rattle-web-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:645257823d22699a337e94659ecde19225b0ab6f74e8a04002abd4ca35e93fff",
+          "dependencies": {
+            "rattle-http": "^0.1"
+          },
           "proof_scope": "memory-safety",
           "proofs": "verified",
           "toolchain": "0.2.0",

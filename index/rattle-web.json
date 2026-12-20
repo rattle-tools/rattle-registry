@@ -1,0 +1,19 @@
+{
+  "name": "rattle-web",
+  "versions": [
+    {
+      "archive": "packages/rattle-web-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:645257823d22699a337e94659ecde19225b0ab6f74e8a04002abd4ca35e93fff",
+      "dependencies": {
+        "rattle-http": "^0.1"
+      },
+      "description": "HTTP routing, middleware and deny-by-default authorization policies for Rattle, built on rattle-http",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-web",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

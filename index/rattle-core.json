@@ -1,0 +1,19 @@
+{
+  "name": "rattle-core",
+  "versions": [
+    {
+      "archive": "packages/rattle-core-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:5f2a152b465e15fb51b186e1e5f7cfd32a411364766a77e3aa5d47877b91c1c3",
+      "dependencies": {
+        "rattle-toml": "^0.1"
+      },
+      "description": "Application foundation for Rattle: explicit components with a dependency-ordered lifecycle, layered typed configuration, and one error type; no reflection",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-core",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}
