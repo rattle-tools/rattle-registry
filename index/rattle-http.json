@@ -1,0 +1,17 @@
+{
+  "name": "rattle-http",
+  "versions": [
+    {
+      "archive": "packages/rattle-http-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:c1674fa8def72f9813ffaa449c39f97c81c6c132b1299b7f7de2e9b302999700",
+      "dependencies": {},
+      "description": "HTTP/1.1 for Rattle: strict message parsers, a response builder, and a minimal blocking server and client",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-http",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

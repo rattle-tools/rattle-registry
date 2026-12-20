@@ -1,0 +1,17 @@
+{
+  "name": "rattle-toml",
+  "versions": [
+    {
+      "archive": "packages/rattle-toml-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:97e9026ed16458cc64d3dafd3a6cff39e351f117f655707ba5636e49f55a3f22",
+      "dependencies": {},
+      "description": "A TOML 1.0 configuration parser for Rattle (without date-times); strict, bounded nesting",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-toml",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

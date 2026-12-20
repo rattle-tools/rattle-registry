@@ -1,0 +1,17 @@
+{
+  "name": "rattle-log",
+  "versions": [
+    {
+      "archive": "packages/rattle-log-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:40b8fc85fc39bb8a5a074429cc0484d945044426da9c174905554b811fb89d95",
+      "dependencies": {},
+      "description": "Structured logging for Rattle: levels, fields, logfmt and JSON lines, redaction, no log injection",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-log",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

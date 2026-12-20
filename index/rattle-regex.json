@@ -1,0 +1,17 @@
+{
+  "name": "rattle-regex",
+  "versions": [
+    {
+      "archive": "packages/rattle-regex-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:f01589ec48428139ca85dac06091a5405cafdad4ece4aab23d7f2106d6f79bba",
+      "dependencies": {},
+      "description": "A linear-time regular expression engine for Rattle (byte-oriented, no backtracking, no catastrophic patterns)",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-regex",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

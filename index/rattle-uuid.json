@@ -1,0 +1,17 @@
+{
+  "name": "rattle-uuid",
+  "versions": [
+    {
+      "archive": "packages/rattle-uuid-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:5129030de252d9e383bec9ea0939c0824a7075e7b2bbb5b3815af034e90bc56e",
+      "dependencies": {},
+      "description": "UUID parsing, formatting and construction (v4, v7, nil, max) for Rattle; the caller supplies randomness",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-uuid",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

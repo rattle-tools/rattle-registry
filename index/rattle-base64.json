@@ -1,0 +1,17 @@
+{
+  "name": "rattle-base64",
+  "versions": [
+    {
+      "archive": "packages/rattle-base64-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:791888a6741d4c3ce3b7319cb287e370248d488edcfd80b06a5aebd0de863985",
+      "dependencies": {},
+      "description": "Strict RFC 4648 Base64 encoding and decoding for Rattle (standard and URL-safe alphabets)",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-base64",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

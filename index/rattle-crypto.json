@@ -1,0 +1,17 @@
+{
+  "name": "rattle-crypto",
+  "versions": [
+    {
+      "archive": "packages/rattle-crypto-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:6c545b238e28867be00046e4f6c3e21d7007247efcf8d7a9a77a22ac68c00cea",
+      "dependencies": {},
+      "description": "SHA-256, HMAC-SHA-256 and constant-structure comparison for Rattle, tested against published vectors (not audited)",
+      "license": "Apache-2.0",
+      "proof_scope": "memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-crypto",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "format": 0,
+  "packages": [
+    {
+      "description": "Verified scanning primitives for JSON: whitespace, digit runs and plain string runs",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "jsonscan",
+      "repository": "https://github.com/rattle-tools/rattle-json",
+      "versions": [
+        {
+          "archive": "packages/jsonscan-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:d199d01c4d65df71bffe05fb47aa7ea70277b3d963d751b997b8fdaac31a9c76",
+          "dependencies": {},
+          "proof_scope": "contracts-and-memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
+      "description": "Strict RFC 4648 Base64 encoding and decoding for Rattle (standard and URL-safe alphabets)",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-base64",
+      "repository": "https://github.com/rattle-tools/rattle-base64",
+      "versions": [
+        {
+          "archive": "packages/rattle-base64-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:791888a6741d4c3ce3b7319cb287e370248d488edcfd80b06a5aebd0de863985",
+          "dependencies": {},
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
+      "description": "SHA-256, HMAC-SHA-256 and constant-structure comparison for Rattle, tested against published vectors (not audited)",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-crypto",
+      "repository": "https://github.com/rattle-tools/rattle-crypto",
+      "versions": [
+        {
+          "archive": "packages/rattle-crypto-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:6c545b238e28867be00046e4f6c3e21d7007247efcf8d7a9a77a22ac68c00cea",
+          "dependencies": {},
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
+      "description": "HTTP/1.1 for Rattle: strict message parsers, a response builder, and a minimal blocking server and client",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-http",
+      "repository": "https://github.com/rattle-tools/rattle-http",
+      "versions": [
+        {
+          "archive": "packages/rattle-http-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:c1674fa8def72f9813ffaa449c39f97c81c6c132b1299b7f7de2e9b302999700",
+          "dependencies": {},
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
+      "description": "Structured logging for Rattle: levels, fields, logfmt and JSON lines, redaction, no log injection",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-log",
+      "repository": "https://github.com/rattle-tools/rattle-log",
+      "versions": [
+        {
+          "archive": "packages/rattle-log-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:40b8fc85fc39bb8a5a074429cc0484d945044426da9c174905554b811fb89d95",
+          "dependencies": {},
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
+      "description": "A linear-time regular expression engine for Rattle (byte-oriented, no backtracking, no catastrophic patterns)",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-regex",
+      "repository": "https://github.com/rattle-tools/rattle-regex",
+      "versions": [
+        {
+          "archive": "packages/rattle-regex-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:f01589ec48428139ca85dac06091a5405cafdad4ece4aab23d7f2106d6f79bba",
+          "dependencies": {},
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
+      "description": "A TOML 1.0 configuration parser for Rattle (without date-times); strict, bounded nesting",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-toml",
+      "repository": "https://github.com/rattle-tools/rattle-toml",
+      "versions": [
+        {
+          "archive": "packages/rattle-toml-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:97e9026ed16458cc64d3dafd3a6cff39e351f117f655707ba5636e49f55a3f22",
+          "dependencies": {},
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    },
+    {
+      "description": "UUID parsing, formatting and construction (v4, v7, nil, max) for Rattle; the caller supplies randomness",
+      "latest": "0.1.0",
+      "license": "Apache-2.0",
+      "name": "rattle-uuid",
+      "repository": "https://github.com/rattle-tools/rattle-uuid",
+      "versions": [
+        {
+          "archive": "packages/rattle-uuid-0.1.0.rpkg.tar.gz",
+          "checksum": "sha256:5129030de252d9e383bec9ea0939c0824a7075e7b2bbb5b3815af034e90bc56e",
+          "dependencies": {},
+          "proof_scope": "memory-safety",
+          "proofs": "verified",
+          "toolchain": "0.2.0",
+          "version": "0.1.0",
+          "yanked": null
+        }
+      ]
+    }
+  ]
+}

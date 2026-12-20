@@ -1,0 +1,17 @@
+{
+  "name": "jsonscan",
+  "versions": [
+    {
+      "archive": "packages/jsonscan-0.1.0.rpkg.tar.gz",
+      "checksum": "sha256:d199d01c4d65df71bffe05fb47aa7ea70277b3d963d751b997b8fdaac31a9c76",
+      "dependencies": {},
+      "description": "Verified scanning primitives for JSON: whitespace, digit runs and plain string runs",
+      "license": "Apache-2.0",
+      "proof_scope": "contracts-and-memory-safety",
+      "proofs": "verified",
+      "repository": "https://github.com/rattle-tools/rattle-json",
+      "toolchain": "0.2.0",
+      "version": "0.1.0"
+    }
+  ]
+}
